@@ -19,28 +19,9 @@
 
 ## 📘 What is the DAA Course About?
 
-The **Design and Analysis of Algorithms (DAA)** course focuses on understanding how algorithms are designed, implemented, and evaluated for efficiency. It teaches students to solve computational problems using optimal strategies while analyzing performance using time and space complexity.
-
-### 🔍 Course Summary
-- Learn to design efficient algorithms for real-world problems.  
-- Understand algorithm efficiency through **Big-O notation**.  
-- Explore major algorithm categories such as:
-  - Divide and Conquer  
-  - Greedy Algorithms  
-  - Dynamic Programming  
-  - Graph Algorithms  
-  - Backtracking  
-- Analyze the performance, correctness, and optimization of algorithms.  
-- Apply algorithmic techniques to model and solve complex problems like shortest path, optimization, searching, and sorting.
-
-### 🎯 Goal
-To equip students with the ability to create **efficient**, **scalable**, and **optimal** solutions for computational problems using strong algorithmic foundations.
-
-
-
-
-
-
-
-
-
+The **Design and Analysis of Algorithms (DAA)** course teaches how to design efficient algorithms
+and analyze their performance using time and space complexity. It covers core concepts like
+Divide and Conquer, Greedy methods, Dynamic Programming, and Graph Algorithms. Students learn
+to evaluate algorithm correctness and optimize solutions for real-world computational problems.
+The course builds strong problem-solving skills and helps in creating scalable and efficient
+solutions through systematic algorithmic techniques.
