@@ -26,3 +26,29 @@ learn major algorithm paradigms like Divide and Conquer, Greedy Algorithms, Dyna
 Backtracking, and Graph Algorithms. The course emphasizes choosing the best algorithm for a
 problem based on efficiency and scalability. It builds strong analytical and problem-solving
 skills needed for software development, optimization, and real-world applications.
+
+
+## 📚 Data Structures and Algorithms Studied
+
+- **Array & Linked List Algorithms** – traversal, insertion, deletion, searching.  
+- **Stack and Queue Algorithms** – expression evaluation, scheduling, BFS support.  
+- **Tree Data Structures** – BST, AVL, Heap, and their insertion/deletion algorithms.  
+- **Graph Algorithms** – BFS, DFS, Dijkstra, Floyd–Warshall, MST (Prim's & Kruskal's).  
+- **Divide and Conquer Algorithms** – Merge Sort, Quick Sort, Binary Search.  
+- **Greedy Algorithms** – Activity selection, Huffman coding, optimal scheduling.  
+- **Dynamic Programming** – Knapsack, LCS, matrix chain multiplication.  
+- **Backtracking Algorithms** – N-Queens, Sudoku solving, subset generation.  
+- **Searching & Sorting Techniques** – Bubble, Selection, Insertion, Merge, Quick Sort.  
+
+
+
+
+
+
+
+
+
+
+
+
+
