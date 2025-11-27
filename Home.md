@@ -40,7 +40,7 @@ skills needed for software development, optimization, and real-world application
 - **Backtracking Algorithms** – N-Queens, Sudoku solving, subset generation.  
 - **Searching & Sorting Techniques** – Bubble, Selection, Insertion, Merge, Quick Sort.  
 
- ## Summary: Connecting DAA With Real-Time Applications (GitHub Code)
+ ##  Connecting DAA With Real-Time Applications 
 
 The Design and Analysis of Algorithms (DAA) course helps apply efficient problem-solving techniques to real-time applications. Concepts such as Greedy algorithms, Dynamic Programming, Divide & Conquer, and Graph Algorithms are widely used in real systems like navigation routing, job scheduling, search engines, network security, and data processing.
 
