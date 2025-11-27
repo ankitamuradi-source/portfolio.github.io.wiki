@@ -40,7 +40,7 @@ skills needed for software development, optimization, and real-world application
 - **Backtracking Algorithms** – N-Queens, Sudoku solving, subset generation.  
 - **Searching & Sorting Techniques** – Bubble, Selection, Insertion, Merge, Quick Sort.  
 
-**Connecting DAA With Real-Time Applications 
+ -**Connecting DAA With Real-Time Applications 
 
 The Design and Analysis of Algorithms (DAA) course helps apply efficient problem-solving techniques to real-time applications. Concepts like Greedy, Dynamic Programming, Divide & Conquer, and Graph Algorithms are used in real systems such as navigation routing, job scheduling, search engines, network security, and data processing.
 By implementing these algorithms in GitHub code repositories, students convert theoretical ideas into practical solutions that can be reused, tested, and improved. GitHub projects with code for sorting, searching, graph traversal, Dijkstra’s pathfinding, and dynamic programming show how algorithm design impacts run-time efficiency and real-world performance
